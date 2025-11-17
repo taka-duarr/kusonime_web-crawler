@@ -1,0 +1,404 @@
+2025-11-13 14:27:49,714 - INFO - Database initialized successfully
+2025-11-13 14:27:51,087 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.129:5001
+2025-11-13 14:27:51,088 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-13 14:27:51,092 - INFO -  * Restarting with stat
+2025-11-13 14:27:51,381 - INFO - Database initialized successfully
+2025-11-13 14:27:51,399 - WARNING -  * Debugger is active!
+2025-11-13 14:27:51,406 - INFO -  * Debugger PIN: 104-698-798
+2025-11-13 14:27:55,908 - INFO - 127.0.0.1 - - [13/Nov/2025 14:27:55] "GET / HTTP/1.1" 200 -
+2025-11-13 14:27:56,895 - INFO - 127.0.0.1 - - [13/Nov/2025 14:27:56] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:27:57,237 - INFO - 127.0.0.1 - - [13/Nov/2025 14:27:57] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:27:57,313 - INFO - 127.0.0.1 - - [13/Nov/2025 14:27:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-13 14:27:57,503 - INFO - 127.0.0.1 - - [13/Nov/2025 14:27:57] "GET /api/stats HTTP/1.1" 200 -
+2025-11-13 14:27:57,560 - INFO - 127.0.0.1 - - [13/Nov/2025 14:27:57] "GET /api/recent_crawls HTTP/1.1" 200 -
+2025-11-13 14:27:57,812 - INFO - 127.0.0.1 - - [13/Nov/2025 14:27:57] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:27:58,899 - INFO - 127.0.0.1 - - [13/Nov/2025 14:27:58] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:27:59,210 - INFO - 127.0.0.1 - - [13/Nov/2025 14:27:59] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:27:59,211 - INFO - 127.0.0.1 - - [13/Nov/2025 14:27:59] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:01,216 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:01] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:01,218 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:01] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:01,461 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:01] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:03,632 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:03] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:03,940 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:03] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:03,943 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:03] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:05,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:05] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:05,921 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:05] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:06,184 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:06] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:07,608 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:07] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:07,914 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:07] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:07,915 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:07] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:09,924 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:09] "GET /anime-list HTTP/1.1" 200 -
+2025-11-13 14:28:09,927 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:09] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:10,183 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:10] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:10,184 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:10] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:11,619 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:11] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:11,925 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:11] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:11,926 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:11] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:13,202 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:13,202 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:13] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:13,465 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:14,615 - INFO - Starting crawl with 3 workers, 20 anime
+2025-11-13 14:28:14,615 - INFO - Crawl thread started successfully
+2025-11-13 14:28:14,615 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:14] "POST /api/start_crawl HTTP/1.1" 200 -
+2025-11-13 14:28:14,929 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:14] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:15,194 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:15] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:15,204 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:15] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:15,241 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:15] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:15,521 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:15] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:15,551 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:15] "GET /api/stats HTTP/1.1" 200 -
+2025-11-13 14:28:15,865 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:15] "GET /api/recent_crawls HTTP/1.1" 200 -
+2025-11-13 14:28:15,922 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:15] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:17,196 - INFO - Found 20 anime links
+2025-11-13 14:28:17,198 - INFO - Processing: gegege-no-kitarou-obakenighter-subtitle-indonesia
+2025-11-13 14:28:17,200 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:17] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:17,201 - INFO - Processing: bandori-argonavis-movie-obligato-subtitle-indonesia
+2025-11-13 14:28:17,206 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:17] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:17,202 - INFO - Processing: acmagame-la-2024-batch-subtitle-indonesia
+2025-11-13 14:28:17,459 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:17] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:18,313 - INFO - Completed: Gegege no Kitarou: Obake Nighter
+2025-11-13 14:28:18,315 - INFO - Processing: bouken-ou-beet-batch-subtitle-indonesia
+2025-11-13 14:28:18,895 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:18] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:19,092 - INFO - Completed: Bouken Ou Beet Batch
+2025-11-13 14:28:19,094 - INFO - Processing: starwars-visions-s2-batch-subtitle-indonesia
+2025-11-13 14:28:19,213 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:19] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:19,215 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:19] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:20,145 - INFO - Completed: Acma Game Live Action (2024)
+2025-11-13 14:28:20,171 - INFO - Processing: starwars-visions-s3-batch-subtitle-indonesia
+2025-11-13 14:28:20,215 - INFO - Completed: Star Wars: Visions Volume 2 Batch
+2025-11-13 14:28:20,216 - INFO - Completed: Argonavis Movie: Ryuusei no Obligato
+2025-11-13 14:28:20,217 - INFO - Processing: tatsukifujimoto-1726-batch-subtitle-indonesia
+2025-11-13 14:28:20,218 - INFO - Processing: acmagame-movie-la-2025-subtitle-indonesia
+2025-11-13 14:28:21,276 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:21] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:21,294 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:21] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:21,473 - INFO - Completed: Acma Game Movie Saigo no Kagi LA (2024)
+2025-11-13 14:28:21,486 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:21] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:21,487 - INFO - Processing: idaten-jump-batch-subtitle-indonesia
+2025-11-13 14:28:21,488 - INFO - Completed: Star Wars: Visions Volume 3 Batch
+2025-11-13 14:28:21,505 - INFO - Processing: bandori-argonavis-movie-axia-subtitle-indonesia
+2025-11-13 14:28:21,521 - INFO - Completed: Tatsuki Fujimoto 17-26 Batch
+2025-11-13 14:28:21,527 - INFO - Processing: phantom-requiem-phantom-bd-batch-subtitle-indonesia
+2025-11-13 14:28:22,041 - INFO - Completed: Phantom: Requiem for the Phantom BD Batch
+2025-11-13 14:28:22,043 - INFO - Processing: shiunjifamily-batch-subtitle-indonesia
+2025-11-13 14:28:22,576 - INFO - Completed: Argonavis Movie: Axia
+2025-11-13 14:28:22,591 - INFO - Processing: fumetsu-no-anata-e-s2-subtitle-indonesia
+2025-11-13 14:28:22,632 - INFO - Completed: Idaten Jump Batch
+2025-11-13 14:28:22,635 - INFO - Processing: acmagame-sp-la-2024-batch-subtitle-indonesia
+2025-11-13 14:28:22,726 - INFO - Completed: Shiunji-ke no Kodomotachi BD Batch
+2025-11-13 14:28:22,728 - INFO - Processing: okitsura-batch-subtitle-indonesia
+2025-11-13 14:28:22,895 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:22] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:23,229 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:23] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:23,241 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:23] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:23,314 - INFO - Completed: Fumetsu no Anata e Season 2 BD Batch
+2025-11-13 14:28:23,332 - INFO - Processing: pjsekai-movie-subtitle-indonesia
+2025-11-13 14:28:23,418 - INFO - Completed: Acma Game: Aratana Kagi LA (2024) Batch
+2025-11-13 14:28:23,433 - INFO - Processing: himesama-goumon-batch-subtitle-indonesia
+2025-11-13 14:28:23,591 - INFO - Completed: Okinawa de Suki BD Batch
+2025-11-13 14:28:23,593 - INFO - Processing: starwars-visions-batch-subtitle-indonesia
+2025-11-13 14:28:24,084 - INFO - Completed: Himesama "Goumon" no Jikan desu BD Batch
+2025-11-13 14:28:24,118 - INFO - Processing: slime-300-s2-batch-sub-indo
+2025-11-13 14:28:24,311 - INFO - Completed: Kowareta Sekai to Utaenai Miku
+2025-11-13 14:28:24,324 - INFO - Processing: kuragehime-bd-batch-subtitle-indonesia
+2025-11-13 14:28:24,642 - INFO - Completed: Star Wars: Visions Batch
+2025-11-13 14:28:24,999 - INFO - Completed: Kuragehime BD Batch
+2025-11-13 14:28:25,069 - INFO - Completed: Slime Taoshite 300-nen S2 BD Batch
+2025-11-13 14:28:25,120 - INFO - Crawl #1 saved to database: 20 anime, 221 downloads
+2025-11-13 14:28:25,123 - INFO - Crawl completed: 20 anime, 221 downloads, time: 10.46s
+2025-11-13 14:28:25,201 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:25] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:25,203 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:25] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:25,462 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:25] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:26,897 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:26] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:27,200 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:27] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:27,204 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:27] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:29,197 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:29] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:29,204 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:29] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:29,462 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:29] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:29,513 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:29] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:29,773 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:29] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:29,841 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:29] "GET /api/stats HTTP/1.1" 200 -
+2025-11-13 14:28:30,087 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:30] "GET /api/recent_crawls HTTP/1.1" 200 -
+2025-11-13 14:28:30,162 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:30] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:30,302 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:30] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:30,411 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:30] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:30,479 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:30] "GET /api/stats HTTP/1.1" 200 -
+2025-11-13 14:28:30,738 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:30] "GET /api/recent_crawls HTTP/1.1" 200 -
+2025-11-13 14:28:30,799 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:30] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:31,050 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:31] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:31,205 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:31] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:31,206 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:31] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:32,896 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:32] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:33,211 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:33] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:33,213 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:33] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:35,926 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:35] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:35,931 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:35] "GET /anime-list HTTP/1.1" 200 -
+2025-11-13 14:28:36,186 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:36] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:36,217 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:36] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:37,601 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:37] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:37,910 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:37] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:37,912 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:37] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:39,922 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:39] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:39,925 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:39] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:40,187 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:40] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:41,612 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:41] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:41,921 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:41] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:41,923 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:41] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:43,913 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:43] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:43,915 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:43] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:44,175 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:44] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:45,612 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:45] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:45,921 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:45] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:45,922 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:45] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:47,937 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:47] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:47,939 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:47] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:48,186 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:48] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:49,608 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:49] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:49,916 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:49] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:49,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:49] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:51,915 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:51] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:51,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:51] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:52,178 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:52] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:53,615 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:53] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:53,922 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:53] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:53,923 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:53] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:55,913 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:55] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:55,913 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:55] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:56,176 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:56] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:57,609 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:57] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:57,915 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:57] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:57,915 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:57] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:59,733 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:59] "GET / HTTP/1.1" 200 -
+2025-11-13 14:28:59,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:59] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:28:59,918 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:59] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:28:59,997 - INFO - 127.0.0.1 - - [13/Nov/2025 14:28:59] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:00,229 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:00] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:00,307 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:00] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:00,546 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:00] "GET /api/stats HTTP/1.1" 200 -
+2025-11-13 14:29:00,624 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:00] "GET /api/recent_crawls HTTP/1.1" 200 -
+2025-11-13 14:29:00,867 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:00] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:01,607 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:01] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:01,911 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:01] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:01,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:01] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:02,225 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:02] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:02,232 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:02] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:02,550 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:02] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:03,609 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:03] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:03,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:03] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:03,919 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:03] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:04,231 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:04] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:04,232 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:04] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:04,548 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:04] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:05,911 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:05] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:05,915 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:05] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:06,176 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:06] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:06,222 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:06] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:06,235 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:06] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:06,487 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:06] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:07,613 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:07] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:07,925 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:07] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:07,930 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:07] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:08,609 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:08] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:08,916 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:08] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:08,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:08] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:09,939 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:09] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:09,960 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:09] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:10,178 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:10] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:10,622 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:10] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:10,924 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:10] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:10,929 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:10] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:11,914 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:11] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:11,916 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:11] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:12,175 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:12] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:12,611 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:12] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:12,930 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:12] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:12,931 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:12] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:13,606 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:13,923 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:13] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:13,923 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:14,683 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:14] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:14,684 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:14] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:14,947 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:14] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:15,625 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:15] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:15,958 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:15] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:15,958 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:15] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:16,913 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:16] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:16,915 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:16] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:17,179 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:17] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:17,608 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:17] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:17,932 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:17] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:17,933 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:17] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:18,925 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:18] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:18,942 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:18] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:19,190 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:19] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:19,614 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:19] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:19,922 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:19] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:19,923 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:19] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:20,234 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:20] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:20,235 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:20] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:20,545 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:20] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:21,608 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:21] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:21,916 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:21] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:21,916 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:21] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:22,912 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:22] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:22,912 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:22] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:23,175 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:23] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:23,613 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:23] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:23,922 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:23] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:23,923 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:23] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:24,918 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:24] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:24,918 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:24] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:25,182 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:25] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:25,605 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:25] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:25,911 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:25] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:25,912 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:25] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:26,614 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:26] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:26,922 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:26] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:26,922 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:26] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:27,913 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:27] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:27,914 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:27] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:28,175 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:28] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:28,221 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:28] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:28,222 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:28] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:28,486 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:28] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:29,605 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:29] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:29,916 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:29] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:29,916 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:29] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:30,224 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:30] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:30,224 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:30] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:30,536 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:30] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:31,921 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:31] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:31,923 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:31] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:32,190 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:32] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:32,236 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:32] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:32,237 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:32] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:32,501 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:32] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:33,614 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:33] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:33,920 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:33] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:33,924 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:33] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:34,231 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:34] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:34,235 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:34] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:34,558 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:34] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:35,852 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:35] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:36,171 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:36] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:36,172 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:36] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:37,056 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:37] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:37,060 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:37] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:37,320 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:37] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:37,365 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:37] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:37,366 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:37] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:37,636 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:37] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:38,227 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:38] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:38,531 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:38] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:38,536 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:38] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:39,924 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:39] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:39,925 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:39] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:40,189 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:40] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:40,234 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:40] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:40,235 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:40] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:40,499 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:40] "GET /anime-list HTTP/1.1" 200 -
+2025-11-13 14:29:40,546 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:40] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:41,606 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:41] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:41,912 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:41] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:41,913 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:41] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:43,914 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:43] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:43,915 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:43] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:44,180 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:44] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:45,609 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:45] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:45,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:45] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:45,918 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:45] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:47,913 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:47] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:47,913 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:47] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:48,176 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:48] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:49,603 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:49] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:49,912 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:49] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:49,913 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:49] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:51,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:51] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:51,918 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:51] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:52,180 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:52] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:53,600 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:53] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:53,910 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:53] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:53,912 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:53] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:55,911 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:55] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:55,912 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:55] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:56,176 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:56] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:57,607 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:57] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:57,918 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:57] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:29:57,919 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:57] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:59,910 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:59] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:29:59,915 - INFO - 127.0.0.1 - - [13/Nov/2025 14:29:59] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:00,175 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:00] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:01,613 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:01] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:01,932 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:01] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:01,932 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:01] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:03,915 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:03] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:03,918 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:03] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:04,181 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:04] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:05,607 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:05] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:05,941 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:05] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:05,941 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:05] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:07,612 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:07] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:07,934 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:07] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:07,934 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:07] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:09,613 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:09] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:09,931 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:09] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:09,932 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:09] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:11,924 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:11] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:11,924 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:11] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:12,186 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:12] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:13,614 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:13,932 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:13,932 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:13] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:15,611 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:15] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:15,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:15] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:15,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:15] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:17,927 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:17] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:17,928 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:17] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:18,186 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:18] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:19,605 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:19] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:19,924 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:19] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:19,925 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:19] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:21,616 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:21] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:21,936 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:21] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:21,937 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:21] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:23,934 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:23] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:23,935 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:23] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:24,195 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:24] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:25,617 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:25] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:25,934 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:25] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:25,935 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:25] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:27,608 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:27] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:27,909 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:27] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:27,925 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:27] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:29,922 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:29] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:29,922 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:29] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:30,188 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:30] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:31,606 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:31] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:31,913 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:31] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:31,916 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:31] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:33,918 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:33] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:33,919 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:33] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:34,178 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:34] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:35,614 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:35] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:35,933 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:35] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:35,933 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:35] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:37,927 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:37] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:30:37,929 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:37] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:30:38,188 - INFO - 127.0.0.1 - - [13/Nov/2025 14:30:38] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:31:13,610 - INFO - 127.0.0.1 - - [13/Nov/2025 14:31:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:31:13,925 - INFO - 127.0.0.1 - - [13/Nov/2025 14:31:13] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:31:13,926 - INFO - 127.0.0.1 - - [13/Nov/2025 14:31:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:32:13,916 - INFO - 127.0.0.1 - - [13/Nov/2025 14:32:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:32:13,918 - INFO - 127.0.0.1 - - [13/Nov/2025 14:32:13] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:32:14,180 - INFO - 127.0.0.1 - - [13/Nov/2025 14:32:14] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:33:13,606 - INFO - 127.0.0.1 - - [13/Nov/2025 14:33:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:33:13,908 - INFO - 127.0.0.1 - - [13/Nov/2025 14:33:13] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:33:13,909 - INFO - 127.0.0.1 - - [13/Nov/2025 14:33:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:34:13,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:34:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:34:13,917 - INFO - 127.0.0.1 - - [13/Nov/2025 14:34:13] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:34:14,173 - INFO - 127.0.0.1 - - [13/Nov/2025 14:34:14] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:35:13,617 - INFO - 127.0.0.1 - - [13/Nov/2025 14:35:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:35:13,932 - INFO - 127.0.0.1 - - [13/Nov/2025 14:35:13] "GET /api/crawl_status HTTP/1.1" 200 -
+2025-11-13 14:35:13,933 - INFO - 127.0.0.1 - - [13/Nov/2025 14:35:13] "GET /api/crawl_logs HTTP/1.1" 200 -
+2025-11-13 14:35:45,757 - INFO -  * Detected change in 'C:\\codingan\\phyton\\web crawler\\app.py', reloading
+2025-11-13 14:35:45,816 - INFO -  * Restarting with stat

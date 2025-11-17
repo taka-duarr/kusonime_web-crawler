@@ -1,0 +1,538 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Latar belakang baru: Gradien Arang/Abu-abu Gelap */
+    background: linear-gradient(135deg, #232526 0%, #414345 100%);
+    min-height: 100vh;
+    padding: 20px;
+    /* Teks utama menjadi terang */
+    color: #f0f0f0;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.header {
+    /* Latar belakang kartu menjadi gelap */
+    background: rgba(40, 40, 40, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.header h1 {
+    color: #ff6600; /* Fallback */
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    /* Aksen gradien Api (Oranye ke Merah) */
+    background: linear-gradient(135deg, #ff8c00, #ff4500);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    /* Latar belakang kartu menjadi gelap */
+    background: rgba(40, 40, 40, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.stat-number {
+    font-size: 2em;
+    font-weight: bold;
+    /* Aksen Oranye Terang */
+    color: #ff6600;
+    margin-bottom: 5px;
+}
+
+/* === CSS UNTUK SEARCH BAR & FILTER === */
+.filter-container {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    flex-wrap: wrap;
+}
+
+#searchBar {
+    width: 60%;
+    min-width: 250px;
+    padding: 15px 20px;
+    font-size: 1.1em;
+    border-radius: 50px;
+    /* Border oranye transparan */
+    border: 3px solid rgba(255, 102, 0, 0.3);
+    /* Latar belakang input gelap */
+    background: rgba(0, 0, 0, 0.3);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    outline: none;
+    transition: all 0.3s ease;
+    /* Teks input menjadi putih */
+    color: #fff;
+}
+
+#searchBar:focus {
+    /* Border oranye penuh saat fokus */
+    border-color: #ff6600;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+#searchBar::placeholder {
+    color: #aaa;
+}
+
+#genreFilter {
+    width: 30%;
+    min-width: 250px;
+    padding: 15px 20px;
+    font-size: 1.1em;
+    border-radius: 50px;
+    border: 3px solid rgba(255, 102, 0, 0.3);
+    background: rgba(0, 0, 0, 0.3);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    outline: none;
+    /* Teks dropdown putih */
+    color: #fff;
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    /* Panah dropdown menjadi putih */
+    background-image: url('data:image/svg+xml;utf8,<svg fill="white" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 20px center;
+    background-size: 24px;
+}
+
+#genreFilter:focus {
+    border-color: #ff6600;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+/* Anime Grid Styles */
+.anime-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.anime-card {
+    /* Kartu anime gelap */
+    background: rgba(40, 40, 40, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.anime-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    /* Border oranye saat hover */
+    border-color: rgba(255, 102, 0, 0.5);
+}
+
+.anime-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    /* Border bawah gambar menjadi oranye */
+    border-bottom: 3px solid #ff6600;
+}
+
+.anime-info {
+    padding: 15px;
+}
+
+.anime-title {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 8px;
+    line-height: 1.3;
+    /* Teks judul terang */
+    color: #f0f0f0;
+    height: 2.6em; 
+    overflow: hidden;
+}
+
+.anime-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 0.8em;
+}
+
+.score {
+    /* Skor menggunakan aksen Kuning */
+    background: #ffdd00;
+    color: #333; /* Teks gelap agar kontras */
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.type {
+    /* Tipe menggunakan aksen Oranye */
+    background: #ff6600;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.75em;
+}
+
+.genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 10px;
+    height: 22px; 
+    overflow: hidden;
+}
+
+.genre-tag {
+    /* Tag genre menggunakan gradien api */
+    background: linear-gradient(135deg, #ff8c00, #ff4500);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.7em;
+    font-weight: bold;
+}
+
+.view-details {
+    /* Tombol detail menggunakan gradien api */
+    background: linear-gradient(135deg, #ff6600, #d95800);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 0.8em;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.view-details:hover {
+    background: linear-gradient(135deg, #d95800, #ff6600);
+    transform: scale(1.05);
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.modal-content {
+    /* Konten modal gelap */
+    background: #2b2b2b;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 40px auto;
+    padding: 0;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+    animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-header {
+    /* Header modal gradien api */
+    background: linear-gradient(135deg, #ff8c00, #ff4500);
+    color: white;
+    padding: 25px;
+    border-radius: 20px 20px 0 0;
+    position: relative;
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 2em;
+    cursor: pointer;
+    color: white;
+    background: none;
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.close-modal:hover {
+    transform: scale(1.2);
+}
+
+.modal-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.modal-body {
+    padding: 25px;
+    color: #f0f0f0; /* Teks modal terang */
+}
+
+.modal-grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.modal-image {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.modal-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.info-item {
+    /* Item info gelap */
+    background: #333;
+    padding: 12px;
+    border-radius: 10px;
+    /* Border kiri oranye */
+    border-left: 4px solid #ff6600;
+}
+
+.info-label {
+    font-weight: bold;
+    /* Label oranye */
+    color: #ff6600;
+    font-size: 0.8em;
+    margin-bottom: 5px;
+}
+
+.synopsis {
+    /* Sinopsis gelap */
+    background: #333;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    /* Border kiri kuning (biar beda) */
+    border-left: 4px solid #ffdd00;
+}
+
+.download-section {
+    border-top: 2px solid #444;
+    padding-top: 20px;
+}
+
+.download-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    /* Judul download oranye */
+    color: #ff6600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.no-downloads {
+    text-align: center;
+    color: #888;
+    padding: 30px;
+    background: #333;
+    border-radius: 10px;
+    font-size: 1em;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    /* Footer lebih pudar */
+    color: #aaa;
+    opacity: 0.9;
+}
+
+/* === CSS UNTUK TABEL DOWNLOAD === */
+.download-group {
+    margin-bottom: 25px;
+    border-radius: 8px;
+    overflow: hidden;
+    /* Grup tabel gelap */
+    border: 1px solid #444;
+    background: #333;
+}
+
+.download-group-title {
+    /* Judul grup tabel abu-abu gelap */
+    background: #414345;
+    color: white;
+    padding: 12px 15px;
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.download-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.download-table tr {
+    /* Border baris lebih gelap */
+    border-bottom: 1px solid #444;
+}
+.download-table tr:last-child {
+    border-bottom: none;
+}
+
+.download-table td {
+    padding: 12px 15px;
+    vertical-align: middle;
+}
+
+.quality-label-box {
+    /* Label kualitas oranye */
+    background: #ff6600;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    min-width: 60px;
+    display: inline-block;
+}
+
+.server-links-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px; 
+    align-items: center;
+}
+
+.server-link-item {
+    display: inline-block;
+    /* Link server oranye */
+    color: #ff8c00;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+.server-link-item:hover {
+    text-decoration: underline;
+    /* Hover jadi kuning */
+    color: #ffdd00;
+}
+.server-separator {
+    color: #666;
+}
+
+
+@media (max-width: 768px) {
+    .anime-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .modal-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .modal-image {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    
+    .header h1 {
+        font-size: 2em;
+    }
+}
+
+
+body {
+    background: #0b0f14;
+    color: #e6eef3;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+.card {
+    background: #11161b;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.5);
+    margin-bottom: 18px;
+}
+
+label { display:block; margin-top:10px; font-weight:600; }
+input[type="number"] { width:100%; padding:10px; margin-top:6px; border-radius:6px; border:1px solid #24303a; background:#0c1114; color:#e6eef3; }
+
+button {
+    margin-top:12px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: linear-gradient(90deg,#07a76f,#039e70);
+    color: white;
+    font-weight: 700;
+}
+
+button.close-modal {
+    all: unset;            /* hapus semua style bawaan */
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    cursor: pointer;
+    font-size: 2em;
+    color: white;
+}
+
+button.secondary { background: #2b2f34; color: white; margin-top:8px; }
+.admin-table { width:100%; border-collapse:collapse; margin-top:10px; }
+.admin-table th, .admin-table td { padding:8px; border-bottom:1px solid #263238; text-align:left; }
+
+

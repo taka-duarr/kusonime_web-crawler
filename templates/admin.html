@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Kusonime Crawler</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #ff6600;
+            --primary-dark: #ff4500;
+            --secondary: #06b6d4;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .timestamp-new {
+            color: #10b981;
+            font-weight: 600;
+        }
+
+        .timestamp-old {
+            color: #f59e0b;
+        }
+
+        .timestamp {
+            color: #64748b;
+        }
+
+        /* Animasi fade-in */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-900 to-slate-800 min-h-screen text-slate-100 p-5">
+    <div class="max-w-7xl mx-auto">
+        <!-- Header -->
+        <div class="glass-card rounded-2xl shadow-2xl p-6 mb-8 text-center animate-fade-in">
+            <h1 class="text-4xl font-bold mb-3 bg-gradient-to-r from-orange-500 to-orange-700 bg-clip-text text-transparent">
+                <i class="fas fa-robot mr-3"></i>Admin Panel Kusonime Crawler
+            </h1>
+            <p class="text-slate-300 text-lg">Kelola dan pantau proses crawling data anime dari Kusonime</p>
+        </div>
+
+        <!-- Dashboard Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            <!-- Card 1: Pengaturan Crawler -->
+            <div class="glass-card rounded-2xl shadow-xl p-6 hover:transform hover:-translate-y-1 transition-all duration-300 animate-fade-in" style="animation-delay: 0.1s">
+                <h2 class="text-xl font-semibold mb-4 text-orange-400 border-b border-slate-600 pb-3">
+                    <i class="fas fa-cog mr-2"></i>Pengaturan Crawler
+                </h2>
+                <form method="POST" action="/set-settings">
+                    <div class="mb-4">
+                        <label class="block text-slate-300 mb-2">
+                            <i class="fas fa-users mr-2"></i>Jumlah Worker
+                        </label>
+                        <input type="number" name="workers" value="{{ settings.max_workers }}" min="1" max="30"
+                               class="w-full bg-slate-800/70 border border-slate-600 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all">
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-slate-300 mb-2">
+                            <i class="fas fa-film mr-2"></i>Jumlah Anime
+                        </label>
+                        <input type="number" name="animes" value="{{ settings.max_anime }}" min="1" max="500"
+                               class="w-full bg-slate-800/70 border border-slate-600 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent transition-all">
+                    </div>
+                    <button type="submit" 
+                            class="w-full bg-gradient-to-r from-orange-400 to-orange-700 hover:from-orange-600 hover:to-orange-700 text-white font-semibold py-3 px-4 rounded-xl transition-all duration-300 transform hover:-translate-y-0.5 hover:shadow-lg flex items-center justify-center gap-2">
+                        <i class="fas fa-save"></i>Simpan Pengaturan
+                    </button>
+                </form>
+            </div>
+
+            <!-- Card 2: Kontrol Crawler -->
+            <div class="glass-card rounded-2xl shadow-xl p-6 hover:transform hover:-translate-y-1 transition-all duration-300 animate-fade-in" style="animation-delay: 0.2s">
+                <h2 class="text-xl font-semibold mb-4 text-orange-400 border-b border-slate-600 pb-3">
+                    <i class="fas fa-play-circle mr-2"></i>Kontrol Crawler
+                </h2>
+                <div class="space-y-4">
+                    <button id="runBtn"
+                            class="w-full bg-gradient-to-r from-orange-400 to-orange-700 hover:from-orange-600 hover:to-orange-700 text-white font-semibold py-3 px-4 rounded-xl transition-all duration-300 transform hover:-translate-y-0.5 hover:shadow-lg flex items-center justify-center gap-2">
+                        <i class="fas fa-play"></i>Mulai Crawling
+                    </button>
+                    
+                    <div class="flex justify-between items-center py-3 border-b border-slate-700">
+                        <span class="text-slate-300">Status:</span>
+                        <span id="statusText" class="font-semibold text-yellow-400">{{ settings.last_status if settings.last_status else 'idle' }}</span>
+                    </div>
+                    
+                    <div class="flex justify-between items-center py-3 border-b border-slate-700">
+                        <span class="text-slate-300">Terakhir dijalankan:</span>
+                        <span class="font-semibold">{{ settings.last_run_time if settings.last_run_time else '-' }}</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Statistik -->
+            <div class="glass-card rounded-2xl shadow-xl p-6 hover:transform hover:-translate-y-1 transition-all duration-300 animate-fade-in" style="animation-delay: 0.3s">
+                <h2 class="text-xl font-semibold mb-4 text-orange-400 border-b border-slate-600 pb-3">
+                    <i class="fas fa-chart-bar mr-2"></i>Statistik
+                </h2>
+                <div class="grid grid-cols-3 gap-4">
+                    <div class="bg-slate-800/50 rounded-xl p-4 text-center border border-slate-700">
+                        <div id="statTime" class="text-2xl font-bold bg-gradient-to-r from-orange-500 to-cyan-400 bg-clip-text text-transparent">0.00</div>
+                        <div class="text-slate-400 text-sm uppercase mt-1">Detik</div>
+                    </div>
+                    <div class="bg-slate-800/50 rounded-xl p-4 text-center border border-slate-700">
+                        <div id="statAnime" class="text-2xl font-bold bg-gradient-to-r from-orange-500 to-cyan-400 bg-clip-text text-transparent">0</div>
+                        <div class="text-slate-400 text-sm uppercase mt-1">Anime</div>
+                    </div>
+                    <div class="bg-slate-800/50 rounded-xl p-4 text-center border border-slate-700">
+                        <div id="statLinks" class="text-2xl font-bold bg-gradient-to-r from-orange-500 to-cyan-400 bg-clip-text text-transparent">0</div>
+                        <div class="text-slate-400 text-sm uppercase mt-1">Links</div>
+                    </div>
+                </div>
+                <a href="/report" class="block mt-4">
+                    <button class="w-full border border-orange-500 text-orange-400 hover:bg-orange-500/10 font-semibold py-3 px-4 rounded-xl transition-all duration-300 flex items-center justify-center gap-2">
+                        <i class="fas fa-external-link-alt"></i>Buka Halaman User
+                    </button>
+                </a>
+            </div>
+        </div>
+
+        <!-- Tabel Hasil Crawling (Full Width) -->
+        <div class="glass-card rounded-2xl shadow-2xl p-6 mb-8 animate-fade-in" style="animation-delay: 0.4s">
+            <h2 class="text-2xl font-semibold mb-6 text-orange-400 border-b border-slate-600 pb-4">
+                <i class="fas fa-table mr-3"></i>Hasil Crawling Terakhir
+            </h2>
+            
+            <div id="results" class="overflow-x-auto">
+                <div class="no-results text-center py-16">
+                    <i class="fas fa-database text-5xl text-slate-500 mb-4"></i>
+                    <p class="text-slate-400 text-lg italic">Belum ada data hasil crawling</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center py-6 border-t border-slate-700 text-slate-500">
+            <p>Kusonime Crawler &copy; 2025 - Sistem Admin Panel</p>
+        </div>
+    </div>
+
+    <script>
+        async function fetchStatus() {
+            try {
+                const res = await fetch('/status');
+                const data = await res.json();
+                const statusText = document.getElementById('statusText');
+                
+                // Update status text and color
+                if (data.running) {
+                    statusText.textContent = 'running';
+                    statusText.className = 'font-semibold text-green-400';
+                } else {
+                    statusText.textContent = data.settings.last_status || 'idle';
+                    statusText.className = 'font-semibold text-yellow-400';
+                }
+                
+                const results = data.results || { anime_list: [] };
+                document.getElementById('statTime').textContent = results.crawling_time ? results.crawling_time.toFixed(2) : '0.00';
+                document.getElementById('statAnime').textContent = results.anime_found || 0;
+                document.getElementById('statLinks').textContent = calculateTotalLinks(results.anime_list);
+
+                document.getElementById('results').innerHTML = renderResults(results);
+            } catch (error) {
+                console.error('Error fetching status:', error);
+                document.getElementById('statusText').textContent = 'error';
+                document.getElementById('statusText').className = 'font-semibold text-red-400';
+            }
+        }
+
+        function renderResults(results) {
+            if (!results || !results.anime_list || results.anime_list.length === 0) {
+                return `
+                    <div class="no-results text-center py-16">
+                        <i class="fas fa-database text-5xl text-slate-500 mb-4"></i>
+                        <p class="text-slate-400 text-lg italic">Belum ada data hasil crawling</p>
+                    </div>
+                `;
+            }
+            
+            return `
+                <div class="overflow-x-auto">
+                    <table class="w-full min-w-full">
+                        <thead>
+                            <tr class="bg-slate-800/70 border-b-2 border-orange-500/30">
+                                <th class="px-6 py-4 text-left font-semibold text-orange-400 text-sm uppercase tracking-wider">Judul Anime</th>
+                                <th class="px-6 py-4 text-left font-semibold text-orange-400 text-sm uppercase tracking-wider">Score</th>
+                                <th class="px-6 py-4 text-left font-semibold text-orange-400 text-sm uppercase tracking-wider">Waktu Crawl</th>
+                                <th class="px-6 py-4 text-left font-semibold text-orange-400 text-sm uppercase tracking-wider">Timestamp</th>
+                                <th class="px-6 py-4 text-left font-semibold text-orange-400 text-sm uppercase tracking-wider">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-700/50">
+                            ${results.anime_list.map(anime => {
+                                const timestamp = anime.timestamp || anime.crawl_time || '-';
+                                const timestampClass = getTimestampClass(timestamp);
+                                
+                                return `
+                                    <tr class="hover:bg-slate-700/30 transition-colors duration-200">
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <div class="font-medium text-slate-100">${anime.title || '-'}</div>
+                                            ${anime.japanese_title ? `<div class="text-sm text-slate-400 mt-1">${anime.japanese_title}</div>` : ''}
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-yellow-500/20 text-yellow-300">
+                                                ⭐ ${anime.score || 'N/A'}
+                                            </span>
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap text-slate-300">
+                                            ${anime.crawl_time ? anime.crawl_time.toFixed(2) + 's' : '-'}
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap ${timestampClass} text-sm">
+                                            ${formatTimestamp(timestamp)}
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-500/20 text-green-300">
+                                                <i class="fas fa-check mr-1"></i>Success
+                                            </span>
+                                        </td>
+                                    </tr>
+                                `;
+                            }).join('')}
+                        </tbody>
+                    </table>
+                </div>
+                
+                <!-- Summary -->
+                <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-slate-800/50 rounded-xl p-4 border border-slate-700">
+                        <div class="text-2xl font-bold text-center bg-gradient-to-r from-orange-500 to-cyan-400 bg-clip-text text-transparent">
+                            ${results.anime_found || 0}
+                        </div>
+                        <div class="text-slate-400 text-sm text-center uppercase mt-1">Total Anime</div>
+                    </div>
+                    <div class="bg-slate-800/50 rounded-xl p-4 border border-slate-700">
+                        <div class="text-2xl font-bold text-center bg-gradient-to-r from-orange-500 to-cyan-400 bg-clip-text text-transparent">
+                            ${calculateTotalLinks(results.anime_list)}
+                        </div>
+                        <div class="text-slate-400 text-sm text-center uppercase mt-1">Total Links</div>
+                    </div>
+                    <div class="bg-slate-800/50 rounded-xl p-4 border border-slate-700">
+                        <div class="text-2xl font-bold text-center bg-gradient-to-r from-orange-500 to-cyan-400 bg-clip-text text-transparent">
+                            ${results.crawling_time ? results.crawling_time.toFixed(2) : '0.00'}s
+                        </div>
+                        <div class="text-slate-400 text-sm text-center uppercase mt-1">Total Waktu</div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function formatTimestamp(timestamp) {
+            if (!timestamp || timestamp === '-') return '-';
+            
+            try {
+                if (typeof timestamp === 'string' && timestamp.includes('-')) {
+                    const date = new Date(timestamp);
+                    if (!isNaN(date.getTime())) {
+                        return date.toLocaleString('id-ID', {
+                            day: '2-digit',
+                            month: '2-digit',
+                            year: 'numeric',
+                            hour: '2-digit',
+                            minute: '2-digit'
+                        });
+                    }
+                }
+                
+                if (typeof timestamp === 'number') {
+                    const now = new Date();
+                    const crawlTime = new Date(now.getTime() - (timestamp * 1000));
+                    return crawlTime.toLocaleString('id-ID', {
+                        day: '2-digit',
+                        month: '2-digit',
+                        year: 'numeric',
+                        hour: '2-digit',
+                        minute: '2-digit'
+                    });
+                }
+                
+                return timestamp;
+            } catch (error) {
+                return timestamp;
+            }
+        }
+
+        function getTimestampClass(timestamp) {
+            if (!timestamp || timestamp === '-') return 'timestamp';
+            
+            try {
+                let date;
+                if (typeof timestamp === 'string' && timestamp.includes('-')) {
+                    date = new Date(timestamp);
+                } else if (typeof timestamp === 'number') {
+                    const now = new Date();
+                    date = new Date(now.getTime() - (timestamp * 1000));
+                } else {
+                    return 'timestamp';
+                }
+                
+                if (isNaN(date.getTime())) return 'timestamp';
+                
+                const now = new Date();
+                const diffHours = (now - date) / (1000 * 60 * 60);
+                
+                if (diffHours < 1) return 'timestamp-new';
+                if (diffHours < 24) return 'timestamp-old';
+                return 'timestamp';
+            } catch (error) {
+                return 'timestamp';
+            }
+        }
+
+        function calculateTotalLinks(animeList) {
+            if (!animeList) return 0;
+            let totalLinks = 0;
+            animeList.forEach(anime => {
+                if (anime.download_links) {
+                    anime.download_links.forEach(qualityGroup => {
+                        totalLinks += qualityGroup.links ? qualityGroup.links.length : 0;
+                    });
+                }
+            });
+            return totalLinks;
+        }
+
+        document.getElementById('runBtn').addEventListener('click', async () => {
+            const btn = document.getElementById('runBtn');
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Starting...';
+            
+            try {
+                await fetch('/run-crawler', { method: 'POST' });
+                btn.innerHTML = '<i class="fas fa-sync-alt fa-spin mr-2"></i>Crawler Running...';
+                
+                setTimeout(() => {
+                    btn.disabled = false;
+                    btn.innerHTML = '<i class="fas fa-play mr-2"></i>Mulai Crawling';
+                }, 5000);
+            } catch (error) {
+                console.error('Error starting crawler:', error);
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fas fa-play mr-2"></i>Mulai Crawling';
+                alert('Gagal memulai crawler. Silakan coba lagi.');
+            }
+        });
+
+        // Fetch status every 3 seconds
+        setInterval(fetchStatus, 3000);
+        window.onload = fetchStatus;
+    </script>
+</body>
+</html>
