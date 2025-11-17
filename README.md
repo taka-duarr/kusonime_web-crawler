@@ -6,8 +6,6 @@ Aplikasi juga memiliki fitur auto-crawl harian jam 13:00 WIB, dengan deteksi ani
 
 ---
 
-![Screenshot](img/kita%20ikuyoooo.jpg)
-
 <img src="img/kita%20ikuyoooo.jpg" width="200">
 
 ## Fitur Utama
